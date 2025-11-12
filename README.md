@@ -31,6 +31,6 @@ echo hello > file.txt
 echo again >> file.txt
 cat file.txt 2> errors.log
 ```
-### Command autocompletion for builtins and executables in $PATH
-### Persistent history through the HISTFILE environment variable
-### Error handling for invalid commands, missing files, and pipes 
+* Command autocompletion for builtins and executables in $PATH
+* Persistent history through the HISTFILE environment variable
+* Error handling for invalid commands, missing files, and pipes 
