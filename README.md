@@ -40,3 +40,29 @@ cat file.txt 2> errors.log
 * *Execution:* Forks processes for external commands, connects pipes using libc and nix.
 * *Builtins:* Runs in-process without forking.
 * *History:* Managed in-memory with optional persistent storage via HISTFILE.
+
+## Build & Run
+### Prerequisites
+[Rust](https://rust-lang.org/tools/install/)
+
+### Clone and build
+```bash
+git clone https://github.com/<your-username>/Shell-Rust-Project.git
+cd rust-shell
+cargo build --release
+```
+### Run|
+```bash
+./target/release/Shell-Rust-Project
+```
+
+### Run with history file
+```bash
+HISTFILE=~/.my_shell_history ./target/release/Shell-Rust-Project
+```
+
+## Tech & Concepts Used
+* Rust standard library (std::process, std::fs, std::io)
+* UNIX syscalls (fork, exec, pipe, dup2) via nix
+* Rustyline for interactive input and autocompletion
+* Manual command parsing, quoting, and redirection logic
