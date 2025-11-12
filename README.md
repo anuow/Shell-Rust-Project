@@ -51,7 +51,7 @@ git clone https://github.com/<your-username>/Shell-Rust-Project.git
 cd rust-shell
 cargo build --release
 ```
-### Run|
+### Run
 ```bash
 ./target/release/Shell-Rust-Project
 ```
